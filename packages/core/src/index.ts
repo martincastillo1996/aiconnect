@@ -64,5 +64,10 @@ export { PLAN_GATEWAY } from './webAccounts/tensorPassAccount.ts';
 export type { FreeAnswersState } from './freeAnswers/freeAnswers.ts';
 export type { PlanAccess, PlanOffer, PlanPrice, PlanSubscription } from './webAccounts/tensorPassPlan.ts';
 export type { PlanLevel } from './webAccounts/tensorPassAccount.ts';
+export { browserModelContext, registerWebMcpTools } from './webMcp.ts';
+export type {
+  RegisterWebMcpToolsOptions, WebMcpAnnotations, WebMcpClient, WebMcpContent, WebMcpImageContent,
+  WebMcpModelContext, WebMcpTextContent, WebMcpTool, WebMcpToolResult,
+} from './webMcp.ts';
 export { WEB_ACCOUNT_NAMES } from './webAccounts/webAccount.ts';
 export type { WebAccountId } from './webAccounts/webAccountStore.ts';
